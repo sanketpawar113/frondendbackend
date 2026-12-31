@@ -3,3 +3,39 @@
     padding: 0;
 
 }
+.nav{
+    display: flex;
+    height: 100px;
+    width: 100%;
+    background-color: #111010;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 1rem;
+}
+.logo{
+    color: azure;
+    /* background-color: bisque; */
+    font-size: 1.25rem;
+  width: 20%;
+}
+.search{
+    height: 30px;
+    width: 35%;
+    /* background-color: blueviolet; */
+
+    
+}
+input
+{
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.box{
+    display: flex;
+    gap: 1rem;
+    width:40%;
+    /* background-color: #f00808; */
+    justify-content: space-evenly;
+}
